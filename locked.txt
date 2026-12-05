@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+0c2c10417f75bfd51bfd74c8430bf66d1b4cdd92e76f025b9d9dd1db669e8a70  Theorems/ZahorskiTheorem/A.lean
+33cb4aa9a82fdf35dcd5442462915a516671265fa47bffb7ad0254ef385cc416  Theorems/ZahorskiTheorem/B.lean
+6dda4a91f1d68c28c672cfe2a6ca0ee85f5f3d7bc67a0ff9e53f4c232d0c6289  Theorems/ZahorskiTheorem/Equiv.lean
